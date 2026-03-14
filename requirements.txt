@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+networkx==3.2.1
+tqdm==4.66.2
+transformers==4.38.2
+torch==2.2.1+cu121
+sentencepiece==0.2.0
+beautifulsoup4==4.12.3
+requests==2.31.0
+protobuf==4.25.3
+streamlit>=1.32.0
+pandas>=2.1.0
+plotly>=5.18.0
+aiohttp>=3.9.0
+numpy<2.0.0
+thefuzz
+python-Levenshtein
+ollama
+duckduckgo-search

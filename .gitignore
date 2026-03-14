@@ -1,0 +1,30 @@
+# Environnements virtuels
+venv/
+.venv/
+env/
+ENV/
+
+# Fichiers Python compilés et caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Fichiers de données (ignorés pour ne pas surcharger le dépôt)
+data/
+*.json
+*.csv
+*.db
+
+# Fichiers spécifiques à l'OS
+.DS_Store
+Thumbs.db
+
+# Fichiers spécifiques aux IDE
+.vscode/
+.idea/
+*.swp
+
+# Fichiers Streamlit générés ou de configuration sensible
+.streamlit/secrets.toml
